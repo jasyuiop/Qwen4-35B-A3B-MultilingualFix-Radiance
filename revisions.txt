@@ -1,0 +1,5 @@
+Qwen/Qwen4-35B-A3B c93e56b88723044caa5fb44d752795e41f7a0cc8
+incoai/Qwen4-35B-A3B-DFlash2 c5a9152602aa9af9165e518f1df3aa09688217fe
+LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA 7aa8b663942e660f6b672b4584799778d4dac50c
+StillDeadcode/qwen4-35b-a3b-iqr-v4 55a158458c48806f745b01dc5112ec418991bf88
+gostar77/qwen4-35b-a3b-hessians 437eb2d2d02eb9c031f96bc0ac5743eddf4154c3
